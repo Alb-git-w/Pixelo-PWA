@@ -1,0 +1,17 @@
+{
+  "name": "Pixelo – editor pixel art",
+  "short_name": "Pixelo",
+  "description": "Editor pixel art con tavolozze, navigator e pixel perfect.",
+  "lang": "it",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#171a26",
+  "theme_color": "#171a26",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
